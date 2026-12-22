@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunpetal GP — a garden kart racer</title>
+    <style>
+        body {
+            background-color: #17301f;
+            color: #d1ffd6;
+            font-family: system-ui, -apple-system, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.05em;
+        }
+        #game {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
+            background: #000;
+        }
+        #status {
+            margin-top: 0.75rem;
+            font-size: 1rem;
+            height: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sunpetal GP</h1>
+    <canvas id="game" width="1280" height="720" aria-label="Sunpetal GP kart racer game"></canvas>
+    <div id="status">Loading...</div>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
